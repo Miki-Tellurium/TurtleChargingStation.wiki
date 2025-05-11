@@ -38,7 +38,7 @@ Returns data about the turtle on the specified side of the station, if there is 
   - `side`: `string` A string representing the side to query (e.g., `"north"`, `"south"`,`"east"`, `"west"`, `"up"`, `"down"`).
 - **Returns:** `table|nil` The data associated with the given side, or `nil` if no data is available.
 
-Example Usage:
+Example:
 ```lua
 local station = peripheral.find("turtle_charging_station")
 local data = station.getSide("north")
@@ -56,7 +56,7 @@ Output:
 Returns data about the turtles on all sides of the station that have data available.
 - **Returns:** `table|nil` A `table` where each side is represented as a key (e.g., `"north"`, `"south"`, etc.), and the associated data for that side as the value. If no turtle is found, returns `nil`.
 
-Example Usage:
+Example:
 ```lua
 local station = peripheral.find("turtle_charging_station")
 local sides = station.getSides()
